@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+target/
+.idea/
+*.iml
+.vscode/
+.env
+*.log
+application-local.yml
+EOF
